@@ -1,8 +1,8 @@
 ---
 title: About
-description: 고려대학교 SW·AI융합대학원 석사과정 | 취약점 진단 전문가
+description: Rebugui의 정보보안 기술 블로그
 date: 2026-02-04
-lastmod: 2026-09-13
+lastmod: 2026-12-04
 aliases:
   - /about/
 menu:
@@ -25,16 +25,7 @@ draft: false
 
 ## 저자 소개
 
-안녕하세요, **양우혁(Rebugui)** 입니다.
-
-**고려대학교 SW·AI융합대학원** 석사과정에서 인공지능과 보안의 접점을 탐구하고 있습니다.
-
-그 이전에는 공공기관 사이버안전센터에서 취약점 진단 전문가로 근무하며 주요정보통신기반시설 보안 진단, 모의해킹, 서버 보안 설정 점검 등 다양한 실무 경험을 쌓았습니다.
-
-### 학술 활동
-
-- **관심 분야**: AI-Assisted Vulnerability Detection, LLM Security, Open-Source Security Automation
-- **소속**: 고려대학교 SW·AI융합대학원
+안녕하세요, **Rebugui**입니다. AI·LLM 보안, 취약점 분석, 오픈소스 보안 자동화에 관심이 있습니다.
 
 ### 보유 기술
 
@@ -55,9 +46,8 @@ draft: false
 
 기술적인 논의나 협업 제안은 언제든 환영합니다.
 
-- **Email**: [uhyang03@gmail.com](mailto:uhyang03@gmail.com)
 - **GitHub**: [github.com/rebugui](https://github.com/rebugui)
-- **LinkedIn**: [linkedin.com/in/rebugui](https://linkedin.com/in/rebugui)
+- **LinkedIn**: [LinkedIn 프로필](https://www.linkedin.com/in/%EC%9A%B0%ED%98%81-%EC%96%91-bb3722257/)
 
 ---
 
@@ -65,4 +55,4 @@ draft: false
 
 ---
 
-*Last updated: 2026-06-19*
+*Last updated: 2026-12-04*
