@@ -1,6 +1,7 @@
 ---
 title: "InfoFlow: 정보가 어디서 어디로 이동하는지 기록하는 브라우저 흐름도 편집기"
 date: 2026-10-02T11:30:00+09:00
+lastmod: 2026-12-04T11:30:00+09:00
 draft: false
 categories:
   - project/infoflow
@@ -26,6 +27,10 @@ image: editor.png
 [InfoFlow 실행하기](https://rebugui.github.io/infoflow/) · [소스 저장소](https://github.com/rebugui/infoflow) · [자체 소스 MIT LICENSE](https://github.com/rebugui/infoflow/blob/main/LICENSE)
 
 업무 담당자와 인터뷰하며 정보 이동을 정리하거나, 시스템 연계 변경 전후를 비교하거나, 설명 자료와 상세 속성표를 함께 준비할 때 활용할 수 있습니다. 다만 실제 트래픽을 수집하거나 시스템 설정을 읽어 자동으로 도면을 만드는 도구는 아닙니다. **입력한 내용의 사실 여부와 보안상 적절성은 작성자가 확인해야 합니다.**
+
+## 편집기 업데이트
+
+외부 주체·시스템·저장소에 아이콘이 표시됩니다. 긴 시스템 이름은 두 줄로 배치하고 필요한 경우 가운데를 줄여, 끝에 붙은 ‘주 서버’와 ‘대기 서버’를 도면에서도 구분할 수 있습니다.
 
 ## NetGraph·InfoFlow·PrivacyFlow 중 무엇을 고를까
 

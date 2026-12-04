@@ -1,6 +1,7 @@
 ---
 title: "PrivacyFlow: 수집부터 파기까지, 개인정보 처리 흐름을 브라우저에서 정리하기"
 date: 2026-10-02T11:30:00+09:00
+lastmod: 2026-12-04T11:30:00+09:00
 draft: false
 categories:
   - project/privacyflow
@@ -27,6 +28,10 @@ image: editor.png
 - [PrivacyFlow 소스 저장소](https://github.com/rebugui/privacyflow)
 - [자체 소스 MIT LICENSE](https://github.com/rebugui/privacyflow/blob/main/LICENSE)
 - [합성 예제 JSON 보기](https://github.com/rebugui/privacyflow/blob/main/examples/privacy-processing-demo.json)
+
+## 편집기 업데이트
+
+정보주체·시스템·저장소를 아이콘으로 구분하고, 처리 단계는 기존 색상과 이름으로 읽을 수 있다. 긴 이름은 앞뒤를 살려 두 줄로 표시하며 JSON 백업과 PPTX 상세 속성에는 전체 이름을 담는다.
 
 ## 어떤 업무에 맞는 편집기인가
 

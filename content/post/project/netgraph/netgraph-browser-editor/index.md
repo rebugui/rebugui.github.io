@@ -1,6 +1,7 @@
 ---
 title: "NetGraph: 서브넷부터 그리는 브라우저 네트워크 구성도 편집기"
 date: 2026-10-02T11:30:00+09:00
+lastmod: 2026-12-04T11:30:00+09:00
 draft: false
 categories:
   - project/netgraph
@@ -25,6 +26,10 @@ image: editor.png
 - **소스:** [rebugui/netgraph](https://github.com/rebugui/netgraph)
 - **라이선스:** [NetGraph 자체 소스의 MIT LICENSE](https://github.com/rebugui/netgraph/blob/main/LICENSE)
 - **따라 보기:** [17종 장비를 담은 합성 JSON 예제](https://github.com/rebugui/netgraph/blob/main/examples/security-all-devices.json)
+
+## 편집기 업데이트
+
+서버·라우터·NAS·보안장비를 장비 아이콘으로 구분할 수 있습니다. 도면과 범례, PPTX에서 같은 아이콘을 사용합니다.
 
 ## 어떤 업무에 맞는가
 
