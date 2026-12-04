@@ -46,8 +46,7 @@ draft: false
 
 기술적인 논의나 협업 제안은 언제든 환영합니다.
 
-- **GitHub**: [github.com/rebugui](https://github.com/rebugui)
-- **LinkedIn**: [LinkedIn 프로필](https://www.linkedin.com/in/%EC%9A%B0%ED%98%81-%EC%96%91-bb3722257/)
+- **이메일**: [uhyang03@gmail.com](mailto:uhyang03@gmail.com)
 
 ---
 
